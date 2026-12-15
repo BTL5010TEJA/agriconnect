@@ -6,7 +6,7 @@ This repository is currently a Flask/SQLite AgriSmart prototype. The requested N
 
 - Added a pure Python daily irrigation baseline using `ETc = ET0 × Kc`, effective rainfall, optional soil-water contribution, irrigation efficiency, and explicit mm-to-m³/litre conversion.
 - Added `POST /api/v1/irrigation/recommendations`, protected by the existing Flask login system, with request validation and clear input errors.
-- Added unit tests for volume conversion, rainfall offsets, coefficient source requirements, and invalid inputs.
+- Added unit and API tests for volume conversion, rainfall offsets, coefficient source requirements, invalid inputs, authentication, and request validation.
 - Added the baseline methodology and current limitations in `docs/IRRIGATION_BASELINE.md`.
 
 ## Not yet implemented
@@ -20,5 +20,5 @@ The existing crop classifier trains from rule-generated synthetic labels. It is 
 ## Verification
 
 ```bash
-python -m unittest -v test_irrigation_engine.py
+python -m unittest -v
 ```

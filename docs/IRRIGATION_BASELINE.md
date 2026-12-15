@@ -37,8 +37,8 @@ A hectare receiving a 10 mm gross depth corresponds to 100 m³ before any furthe
 
 ## Local verification
 
-Run the dependency-free calculation tests with:
+Run the calculation and API tests with:
 
 ```bash
-python -m unittest -v test_irrigation_engine.py
+python -m unittest -v
 ```
